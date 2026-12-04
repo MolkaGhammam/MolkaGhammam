@@ -61,3 +61,6 @@ Developed a marketplace for Tunisian handcrafted products during a full-stack in
 Building reliable enterprise software, making financial systems easier to understand, and applying AI where it helps people do their work. I value clear collaboration, continuous learning and paying attention to the details that make software dependable.
 
 **Open to software engineering opportunities.** [Let’s connect](mailto:ghammammolka185@gmail.com).
+
+
+[![View my CV](https://img.shields.io/badge/View%20my%20CV-344B9B?style=for-the-badge)](Molka_Ghammam_CV_Updated.pdf)

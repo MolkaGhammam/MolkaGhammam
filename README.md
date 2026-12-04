@@ -8,6 +8,8 @@
 
 **Business logic, thoughtful interfaces & software that earns trust.**
 
+[![Explore my portfolio](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-B04A78?style=for-the-badge)](https://molka-ghammam.vercel.app/)
+
 ![Full Stack](https://img.shields.io/badge/FULL%20STACK-344B9B?style=for-the-badge) ![Financial Systems](https://img.shields.io/badge/FINANCIAL%20SYSTEMS-6747A6?style=for-the-badge) ![AI Integration](https://img.shields.io/badge/AI%20INTEGRATION-B04A78?style=for-the-badge) ![Quality](https://img.shields.io/badge/SOFTWARE%20QUALITY-985529?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2858A5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-ghammam-560015226/) &nbsp; [![Email](https://img.shields.io/badge/Email-913F69?style=flat-square&logo=gmail&logoColor=white)](mailto:ghammammolka185@gmail.com) &nbsp; ![Location](https://img.shields.io/badge/Tunisia-584D91?style=flat-square)
@@ -63,4 +65,4 @@ Building reliable enterprise software, making financial systems easier to unders
 **Open to software engineering opportunities.** [Let’s connect](mailto:ghammammolka185@gmail.com).
 
 
-[![View my CV](https://img.shields.io/badge/View%20my%20CV-344B9B?style=for-the-badge)](Molka_Ghammam_CV_Updated.pdf)
+[![View my CV](https://img.shields.io/badge/View%20my%20CV-344B9B?style=for-the-badge)](Molka_Ghammam_CV_Portfolio.pdf)

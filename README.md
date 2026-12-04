@@ -4,69 +4,58 @@
 
 ### Full Stack Software Engineer
 
-Building thoughtful software for business workflows, financial systems and AI-assisted applications.
+**Business logic, thoughtful interfaces & software that earns trust.**
 
-![Full stack](https://img.shields.io/badge/Full_Stack-1E3A5F?style=flat-square) ![Financial systems](https://img.shields.io/badge/Financial_Systems-285F99?style=flat-square) ![AI integration](https://img.shields.io/badge/AI_Integration-5269A6?style=flat-square) ![Quality](https://img.shields.io/badge/Software_Quality-415A77?style=flat-square)
+![Full Stack](https://img.shields.io/badge/FULL%20STACK-344B9B?style=for-the-badge) ![Financial Systems](https://img.shields.io/badge/FINANCIAL%20SYSTEMS-6747A6?style=for-the-badge) ![AI Integration](https://img.shields.io/badge/AI%20INTEGRATION-B04A78?style=for-the-badge) ![Quality](https://img.shields.io/badge/SOFTWARE%20QUALITY-985529?style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2457A6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-ghammam-560015226/) [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:ghammammolka185@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2858A5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-ghammam-560015226/) &nbsp; [![Email](https://img.shields.io/badge/Email-913F69?style=flat-square&logo=gmail&logoColor=white)](mailto:ghammammolka185@gmail.com) &nbsp; ![Location](https://img.shields.io/badge/Tunisia-584D91?style=flat-square)
 
 </div>
 
 ---
 
-Computer Science Engineering graduate from ESPRIT with experience developing full-stack applications, implementing business logic and testing connected workflows. My work spans financial services, education, healthcare and developer tools, with a focus on practical AI integration and software quality.
+I’m a Computer Science Engineering graduate from ESPRIT who enjoys turning complex requirements into useful, understandable software. My experience spans financial workflows, education, healthcare and developer tools — from building interfaces and APIs to testing how the pieces work together.
 
-## Currently building
+## Currently building · PayLens
 
-### [PayLens](https://github.com/MolkaGhammam/paylens) · Active development
+[![PayLens](https://img.shields.io/badge/PAYLENS-EXPLAINABLE%20PAYROLL-3F5FB4?style=for-the-badge)](https://github.com/MolkaGhammam/paylens) ![Active development](https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-7C5299?style=flat-square)
 
-An independent payroll project exploring how to make payslips easier to understand. It combines configurable fictional calculation rules, line-level explanations and role-based access with automated tests.
+A personal project exploring a question: **how can a payslip explain the numbers behind it?** PayLens combines configurable fictional payroll rules, line-level explanations, role-based access and automated tests.
 
 **Java 21 · Spring Boot · React · TypeScript · PostgreSQL**
 
 ## Selected work
 
-### [Accounting & Tax Management](https://github.com/MolkaGhammam/accounting-tax-management-platform)
+**[Accounting & Tax Management](https://github.com/MolkaGhammam/accounting-tax-management-platform)** · Financial workflows  
+Contributed to sales, purchases and monthly declarations, including calculations, validation, document generation and testing with a wider team.  
+`React` `TypeScript` `Node.js` `MongoDB`
 
-Contributed to sales, purchases and monthly declaration workflows, including financial calculations, validation and document generation. Tested business rules, permissions and connected flows alongside a wider team.
+**[Education Management](https://github.com/MolkaGhammam/education-management-platform)** · Learning & AI  
+Developed role-aware interfaces, contributed to the AI assistant and PDF export, and tested connected education workflows.  
+`React` `TypeScript` `Node.js` `MongoDB`
 
-`React` `TypeScript` `Node.js` `Express` `MongoDB`
-
-### [Education Management](https://github.com/MolkaGhammam/education-management-platform)
-
-Developed and improved role-aware interfaces, contributed to the AI assistant and PDF export, and investigated defects across education workflows. Performed functional and regression testing with the team.
-
-`React` `TypeScript` `Node.js` `Express` `MongoDB`
-
-### [CodeScribe](https://github.com/MolkaGhammam/CodeScribe)
-
-An AI-powered developer tool for generating technical documentation and exploring it through Q&A. Built an IntelliJ IDEA plugin and contributed to the Python backend and API integration. [Explore the backend](https://github.com/MolkaGhammam/codescribe-backend).
-
+**[CodeScribe](https://github.com/MolkaGhammam/CodeScribe)** · Developer tools & AI  
+Built an IntelliJ plugin and contributed to the Python backend for AI-assisted technical documentation and Q&A. [Backend →](https://github.com/MolkaGhammam/codescribe-backend)  
 `Kotlin` `IntelliJ Platform` `Python` `REST API`
 
-### [MediColGes](https://github.com/MolkaGhammam/MediColGes)
-
-A collaborative medical data collection platform. Designed and built the real-time doctors’ chat and contributed to the wider platform as part of a team.
-
+**[MediColGes](https://github.com/MolkaGhammam/MediColGes)** · Healthcare & collaboration  
+Designed and built the real-time doctors’ chat and contributed to a collaborative medical data platform as part of a team.  
 `React` `Node.js` `MongoDB` `Socket.IO`
 
-### [HandMade](https://github.com/MolkaGhammam/HandMade)
-
-An e-commerce platform for Tunisian handcrafted products, developed during a full-stack internship, from product browsing to checkout.
-
+**[HandMade](https://github.com/MolkaGhammam/HandMade)** · E-commerce  
+Developed a marketplace for Tunisian handcrafted products during a full-stack internship, from product browsing to checkout.  
 `React` `Node.js` `Express` `MySQL`
 
-## Technical expertise
+## My toolkit
 
-**Backend** · Java, Spring Boot, Node.js, Express, Python, REST APIs  
-**Frontend** · React, Angular, TypeScript, JavaScript  
-**Data** · PostgreSQL, MongoDB, MySQL, SQL  
-**Security** · Authentication, JWT, authorization and role-based access  
-**Quality** · Functional, regression and end-to-end testing; JUnit and Postman  
-**Tools** · Git, GitHub Actions, Docker, Azure Pipelines, Kotlin and IntelliJ Platform
+![Java](https://img.shields.io/badge/Java-344B9B?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-42659F?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-5264A1?style=flat-square) ![Python](https://img.shields.io/badge/Python-66579B?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-795195?style=flat-square)  
+![React](https://img.shields.io/badge/React-375E9D?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-485DA4?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-74569D?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-9B4F84?style=flat-square)  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-42608C?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-625A92?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-87567F?style=flat-square)
 
-## What interests me
+**Engineering practices:** REST APIs · authentication & role-based access · functional, regression and end-to-end testing · Git & CI/CD
 
-Enterprise applications · Financial systems · AI-powered tools · Secure architecture · Software quality
+## What I care about
 
-Open to software engineering opportunities. [Let’s connect](mailto:ghammammolka185@gmail.com).
+Building reliable enterprise software, making financial systems easier to understand, and applying AI where it helps people do their work. I value clear collaboration, continuous learning and paying attention to the details that make software dependable.
+
+**Open to software engineering opportunities.** [Let’s connect](mailto:ghammammolka185@gmail.com).

@@ -1,3 +1,5 @@
+![Molka Ghammam — full stack, financial systems and AI](profile-identity.gif)
+
 <div align="center">
 
 # Molka Ghammam
